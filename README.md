@@ -31,3 +31,6 @@ This starter is designed for Cloudflare Workers.
 ```bash
 npm run deploy
 ```
+
+## Live smoke deployment
+- `https://operator-stack-starter.thechas3.workers.dev`
